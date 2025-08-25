@@ -1,0 +1,27 @@
+{
+  "name": "generic-agent-context-mcp",
+  "version": "1.0.0",
+  "description": "A tool to gather context from all agent instruction files.",
+  "main": "index.js",
+  "bin": {
+    "mcp": "./index.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Tamir-Altshuler/generic-agent-context-mcp.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Tamir-Altshuler/generic-agent-context-mcp/issues"
+  },
+  "homepage": "https://github.com/Tamir-Altshuler/generic-agent-context-mcp#readme",
+  "dependencies": {
+    "glob": "^11.0.3"
+  }
+}
